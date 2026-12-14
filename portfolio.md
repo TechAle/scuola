@@ -1,12 +1,11 @@
 ---
 name: Concorso Fotografico
-tagline: Un sito PHP per un concorso, dall'iscrizione alla classifica
-description: Sito completo in PHP e MySQL per un concorso fotografico scolastico, con registrazione verificata via email, caricamento e voto delle foto, commenti, segnalazioni, pannello di amministrazione e classifica esportata in PDF.
-highlight: PHP e MySQL, senza framework
+tagline: Un sito PHP completo, dall'iscrizione alla classifica
+description: Sito in PHP e MySQL senza framework per un concorso fotografico, dall'iscrizione alla classifica in PDF. Registrazione con verifica email, upload, voti, moderazione e mappa, 7.300 righe e 13 tabelle con trigger.
+highlight: 7.300 righe · 13 tabelle · PDF generato
 stack:
-  - PHP
-  - MySQL
-languages: [PHP, JavaScript]
+  linguaggi: [PHP, JavaScript]
+  database: [MySQL]
 types: [fullstack, backend]
 priority: 3
 status: finished
