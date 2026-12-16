@@ -6,7 +6,7 @@ highlight: 7.300 righe · 13 tabelle · PDF generato
 stack:
   linguaggi: [PHP, JavaScript]
   database: [MySQL]
-types: [fullstack, backend]
+types: [fullstack, backend, frontend]
 priority: 3
 status: finished
 start_date: 2021-05
